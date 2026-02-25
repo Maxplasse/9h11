@@ -1,0 +1,7 @@
+setup/.env.setup
+setup/node_modules/
+.env.local
+.claude/settings.json
+node_modules/
+out/
+.next/
